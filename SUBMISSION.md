@@ -3,7 +3,7 @@
 **Candidate Name:** Aditi Singh
 **Institution & Roll Identifier:** Vellore Institute of Technology Bhopal University | [    23BCE10531]
 **GitHub Repository Link:** [https://github.com/adiitiiisiingh/yubi-challenge-voiceguard.git]
-**Target Commit Hash:** [#]
+**Target Commit Hash:** [ff177af6b5e3649ee6c3c2e14845f03f87e0f5687ffac7b9489f4327073eae28]
 
 ## 1. Problem Definition
 Voice agents handle ~100,000 calls/day. We need to audit *every* call against policy and safety invariants, with provable guarantees: each call judged exactly once, deterministically, with a tamper-evident record, despite dirty streams (duplicates, out-of-order events, malformed payloads).
