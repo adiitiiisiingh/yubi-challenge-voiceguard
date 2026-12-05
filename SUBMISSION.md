@@ -1,9 +1,9 @@
 # Problem 4 – AI Voice Agent Safety & Invariant Verification
 
-**Candidate Name:** [Full Name]
-**Institution & Roll Identifier:** [College Name] | [Roll Number]
-**GitHub Repository Link:** https://github.com/adiitiiisiingh/Yubi-Engineering-Campus-Challenge
-**Target Commit Hash:** [SHA]
+**Candidate Name:** Aditi Singh
+**Institution & Roll Identifier:** Vellore Institute of Technology Bhopal University | [    23BCE10531]
+**GitHub Repository Link:** [https://github.com/adiitiiisiingh/yubi-challenge-voiceguard.git]
+**Target Commit Hash:** [#]
 
 ## 1. Problem Definition
 Voice agents handle ~100,000 calls/day. We need to audit *every* call against policy and safety invariants, with provable guarantees: each call judged exactly once, deterministically, with a tamper-evident record, despite dirty streams (duplicates, out-of-order events, malformed payloads).
@@ -44,11 +44,11 @@ Edge cases: zero-width/full-width digits, spoken numbers, 10k-char regex payload
 ## 6. Empirical Benchmarks & Performance Metrics
 Corpus: seed 7, 102,338 lines (100,117 unique, 2,180 duplicates, 41 conflicts, 117 malformed), **synthetic**, labelled by my own simulator; identical counts on both machines.
 - Linux, 1 vCPU, Python 3.12.3: 6,032 calls/s (100k-call day in 16.6 s); latency p50/p95/p99 = 145/192/256 µs.
-- Windows PC, 16 workers: 20,354 calls/s (4.9 s).
+- - Windows PC, 16 workers: 20,354 calls/s (4.9 s). Same code in Docker: 28,768 calls/s; `docker run` end to end 7.5 s (limit 3 min).
 - Seen phrasings: precision = recall = 1.000 (expected: shared authorship).
 - Held-out phrasings: INV-02/03/05 recall 1.000; INV-04 0.847, INV-06 0.857 (paraphrases missed); INV-01 precision 0.748.
 - No real-traffic accuracy is claimed.
-- Agent layer: tested offline (scripted models, mock, local HTTP stub). Real-model accuracy: [measure with `review`].
+- - Agent layer: tested offline (scripted models, mock, local HTTP stub). Real run (openai/gpt-oss-120b, N calls): X of Y missed violations recovered, Z false alarms.
 
 ## 7. Trade-Off Analysis & Scalability Limits
 Lexicon rules give speed and determinism but cap paraphrase recall; the agent layer targets exactly that gap, at API cost and latency.
