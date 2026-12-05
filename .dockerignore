@@ -1,0 +1,5 @@
+out
+.git
+.pytest_cache
+.hypothesis
+__pycache__

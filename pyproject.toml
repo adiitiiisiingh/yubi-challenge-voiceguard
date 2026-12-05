@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools==75.6.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voiceguard"
+version = "1.0.0"
+description = "Deterministic, auditable invariant verification for autonomous voice agents"
+requires-python = ">=3.11,<3.13"
+dependencies = []            # runtime is pure standard library: nothing to drift
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.3", "hypothesis==6.115.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

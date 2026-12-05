@@ -1,0 +1,22 @@
+out/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+*.pyc
+.venv/
+venv/
+*.log.lock
+.env
+*.cache.jsonl
+agent_cache.jsonl
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Coverage and build files
+.coverage
+htmlcov/
+dist/
+build/

@@ -1,0 +1,9 @@
+# Fully pinned (generated with `pip freeze` on Python 3.12). Runtime needs none of these;
+# they are only used for the test suite.
+attrs==26.1.0
+hypothesis==6.115.3
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+pytest==8.3.3
+sortedcontainers==2.4.0
